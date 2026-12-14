@@ -13,7 +13,7 @@
 - 👨‍💻 Projects: https://github.com/kokilk
 - 💬 Ask me about **AI agents, workflow automation, RAG systems, and real-world AI ROI**
 - 📫 Reach me at **kokiltn@gmail.com**
-- 📄 Portfolio: https://kokil-portfolio.vercel.app/
+- 📄 Portfolio: https://claude-portfolio-swart.vercel.app/
 - ⚡ Fun fact: **Still learning to swim after 15 years (consistency > talent)**
 
 <h3 align="left">Connect with me:</h3>
